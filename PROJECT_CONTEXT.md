@@ -1,31 +1,25 @@
-# PROJECT CONTEXT
+## Current Development Task (AI Workflow)
 
-## Project: AI Study Assistant
+Current goal:
+Add database to store chat history.
 
-## Current Features
+Requirements:
 
-* Upload file
-* Extract text
-* Ask AI
-* AI generates answer
+* create chat_history table
+* implement saveChat()
+* implement getHistory()
+* integrate with chat API
 
-## Flow
+## Rules (IMPORTANT)
 
-Upload file → Extract text → Ask AI → AI answer
-
-## Goal
-
-Store chat history in database
-
-## Structure
-
-* app/api/chat → AI API
-* lib → logic
-* components → UI
-
-## Rules
-
-* Do NOT modify AI logic
-* Do NOT modify upload logic
+* Do NOT modify existing AI logic
+* Do NOT modify file upload or document logic
 * Only add new code
-* Do NOT refactor project
+* Do NOT refactor project structure
+
+## Notes for AI
+
+This project is developed by multiple developers.
+
+Only work on the assigned module (database / UI / API).
+Do not modify unrelated files.
